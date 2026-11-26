@@ -1,0 +1,40 @@
+# Types of Hackers
+
+## What is a Hacker?
+A hacker is a person who uses technical skills to find and exploit
+weaknesses in computer systems, networks, or software. The intent
+behind the action decides whether it is legal or illegal.
+
+## Main Types
+
+### 1. White Hat Hacker (Ethical Hacker)
+- Hacks with **permission** of the system owner
+- Goal: find vulnerabilities and fix them before attackers do
+- Works as penetration tester, security analyst, etc.
+- Fully legal
+
+### 2. Black Hat Hacker
+- Hacks **without permission** for personal gain or to cause harm
+- Goal: steal data, money, spread malware, etc.
+- Illegal
+
+### 3. Grey Hat Hacker
+- In between white and black hat
+- Hacks without permission, but usually **without malicious intent**
+- May report the bug to the owner, sometimes asking for a reward
+- Still illegal because there was no authorization
+
+## Other Types
+
+| Type | Description |
+|------|-------------|
+| Script Kiddie | Beginner who uses ready-made tools without understanding them |
+| Hacktivist | Hacks to promote a political or social cause |
+| Red Hat | Targets black hat hackers, often aggressively |
+| Blue Hat | Tests software for bugs before release (or does revenge hacking) |
+| State-Sponsored | Hackers working for a government for spying or cyber warfare |
+| Insider Threat | Employee or person inside an organization who misuses access |
+
+## Key Takeaway
+The main difference is **permission and intent**. Ethical hacking
+always needs written authorization from the owner.
