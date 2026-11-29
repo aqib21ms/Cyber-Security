@@ -1,0 +1,32 @@
+# Understanding Network
+
+## What is a Network?
+A network is a group of connected devices (computers, phones, servers,
+printers) that share data and resources. The internet is the largest
+network in the world.
+
+## Key Terms
+| Term | Meaning |
+|------|---------|
+| Host | Any device on a network |
+| Router | Connects different networks and decides the path of data |
+| Switch | Connects devices inside the same network |
+| IP Address | Address of a device on a network |
+| MAC Address | Unique hardware ID of a network card |
+| Port | A door for a specific service on a device (80 = HTTP, 443 = HTTPS) |
+| Protocol | Set of rules for sending data (HTTP, TCP, DNS) |
+
+## Types of Networks
+- **LAN:** small area like a home or office
+- **WAN:** large area, cities or countries (the internet)
+- **MAN:** covers a city
+- **PAN:** very small, personal devices (Bluetooth)
+
+## Client-Server Model
+The client (my browser) sends a request, and the server (the website's
+computer) sends back a response.
+
+## Why it matters in Ethical Hacking
+Most attacks and tests happen over a network. In footprinting, I collect
+information like IP addresses, DNS records, and open ports of a target.
+Without network basics, tool results won't make sense.
