@@ -1,0 +1,28 @@
+# Network Commands
+
+| Command | OS | What it does |
+|---------|----|--------------|
+| `ifconfig` | Linux/macOS | Shows my network interfaces |
+| `ipconfig` | Windows | Windows version of ifconfig |
+| `ping` | All | Checks if a target is alive |
+| `tracert` | Windows | Shows the path packets take to a target |
+| `traceroute` | Linux/macOS | Same as tracert |
+
+---
+
+## ifconfig / ipconfig
+Shows my own network details like IP address, subnet mask, gateway and MAC address.
+- Linux: `ifconfig`
+- Windows: `ipconfig`, and `ipconfig /all` for full details
+- `ipconfig /release` and `ipconfig /renew` to get a fresh IP
+
+## ping
+Checks whether a target is reachable.
+- `ping google.com`
+- Windows: `-n 4` for 4 packets, `-t` for continuous
+- Linux: `-c 4` for 4 packets
+
+## tracert / traceroute
+Shows every router (hop) between me and the target.
+- Windows: `tracert google.com`
+- Linux: `traceroute google.com`
